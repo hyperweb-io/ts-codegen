@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.15.1](https://github.com/hyperweb-io/ts-codegen/compare/@cosmwasm/ts-codegen@1.15.0...@cosmwasm/ts-codegen@1.15.1) (2026-11-26)
+
+**Note:** Version bump only for package @cosmwasm/ts-codegen
+
 # [1.15.0](https://github.com/hyperweb-io/ts-codegen/compare/@cosmwasm/ts-codegen@1.14.0...@cosmwasm/ts-codegen@1.15.0) (2026-09-01)
 
 ### Bug Fixes

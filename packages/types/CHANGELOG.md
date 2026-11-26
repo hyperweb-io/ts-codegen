@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.6.1](https://github.com/hyperweb-io/ts-codegen/compare/@cosmwasm/ts-codegen-types@1.6.0...@cosmwasm/ts-codegen-types@1.6.1) (2026-11-26)
+
+**Note:** Version bump only for package @cosmwasm/ts-codegen-types
+
 # [1.6.0](https://github.com/hyperweb-io/ts-codegen/compare/@cosmwasm/ts-codegen-types@1.5.0...@cosmwasm/ts-codegen-types@1.6.0) (2026-09-01)
 
 **Note:** Version bump only for package @cosmwasm/ts-codegen-types
